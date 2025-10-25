@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration Form</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+        .container {
+            width: 300px;
+            margin: 30px auto;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, select {
+            width: 100%;
+            padding: 6px;
+            margin-top: 5px;
+            margin-bottom: 12px;
+        }
+        input[type="submit"] {
+            width: 100%;
+            padding: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h3>Event Registration Form</h3>
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="fullname" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" required>
+
+            <label>Select Event:</label>
+            <select name="event" required>
+                <option value="">Select Event</option>
+                <option>Technical Event</option>
+                <option>Cultural Event</option>
+                <option>Sports Event</option>
+            </select>
+
+            <input type="submit" value="Register">
+        </form>
+    </div>
+
+</body>
+</html>
